@@ -113,21 +113,73 @@
         "type": "LineString",
         "coordinates": [
           [
-            -0.516095,
-            44.720591
+            -0.536603,
+            44.74957
           ],
           [
-            -0.515749,
-            44.720706
+            -0.536269,
+            44.749689
           ]
         ]
       },
       "properties": {
-        "Titre": "Passage piéton provisoire",
-        "Type": "Circulation alternée",
-        "Marché": "GCOA8",
+        "Titre": "PN10 fermé",
         "Date début": "2026-11-30",
-        "Date fin": "2026-12-04"
+        "Type": "Route barrée",
+        "Marché": "GCOA7",
+        "Date fin": "2026-12-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.519511,
+            44.728748
+          ],
+          [
+            -0.521324,
+            44.727407
+          ]
+        ]
+      },
+      "properties": {
+        "Titre": "Démolition PRO Marguerites",
+        "Date début": "2027-01-15",
+        "Date fin": "2027-01-18",
+        "Type": "Route barrée",
+        "Durée max (j)": "3",
+        "Marché": "GCOA3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.512397,
+            44.726027
+          ],
+          [
+            -0.512709,
+            44.725527
+          ],
+          [
+            -0.512786,
+            44.725333
+          ]
+        ]
+      },
+      "properties": {
+        "Date début": "2027-01-15",
+        "Date fin": "2027-01-18",
+        "Type": "Circulation alternée",
+        "Détail": "Mise en place d'un alternat afin de permettre le croisement de bus sur cet itinéraire",
+        "Marché": "GCOA3",
+        "Titre": "Alternat Déconstruction PRO Marguerites"
       }
     },
     {
@@ -3332,6 +3384,30 @@
         "type": "LineString",
         "coordinates": [
           [
+            -0.516095,
+            44.720591
+          ],
+          [
+            -0.515749,
+            44.720706
+          ]
+        ]
+      },
+      "properties": {
+        "Titre": "Passage piéton provisoire",
+        "Type": "Circulation alternée",
+        "Marché": "GCOA8",
+        "Date début": "2026-11-30",
+        "Date fin": "2026-12-04",
+        "Arrêté": "2026/255"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             -0.512817,
             44.725241
           ],
@@ -3554,35 +3630,6 @@
         "Type": "Route barrée",
         "Durée max (j)": "46",
         "Marché": "GCOA8"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -0.512397,
-            44.726027
-          ],
-          [
-            -0.512709,
-            44.725527
-          ],
-          [
-            -0.512786,
-            44.725333
-          ]
-        ]
-      },
-      "properties": {
-        "Date début": "2026-11-20",
-        "Date fin": "2026-11-28",
-        "Type": "Circulation alternée",
-        "Détail": "Mise en place d'un alternat afin de permettre le croisement de bus sur cet itinéraire",
-        "Marché": "GCOA3",
-        "Titre": "Alternat Déconstruction PRO Marguerites",
-        "Arrêté": "GM-2026-249-ACT"
       }
     }
   ]
