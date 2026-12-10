@@ -20,10 +20,11 @@
       },
       "properties": {
         "name": "Av SME Veolia - 0,3km",
-        "styleUrl": "#line-FFEA00-4633-nodesc",
-        "stroke-opacity": 1,
-        "stroke": "#ffea00",
-        "stroke-width": 4.633
+        "Titre": "Auscultation chaussée",
+        "Date début": "2027-01-04",
+        "Date fin": "2027-02-02",
+        "Détail": "Carottages de chaussée afin d’ausculter les RD.",
+        "Type": "Circulation alternée"
       }
     },
     {
@@ -165,10 +166,11 @@
       },
       "properties": {
         "name": "Avenue de Courrejean - 2,4km",
-        "styleUrl": "#line-F9A825-4456-nodesc",
-        "stroke-opacity": 1,
-        "stroke": "#f9a825",
-        "stroke-width": 4.456
+        "Titre": "Auscultation chaussée",
+        "Date début": "2027-01-04",
+        "Date fin": "2027-02-02",
+        "Détail": "Carottages de chaussée afin d’ausculter les RD.",
+        "Type": "Circulation alternée"
       }
     },
     {
@@ -215,10 +217,11 @@
       },
       "properties": {
         "name": "Avenue de la Gare SME- 0.6km",
-        "styleUrl": "#line-FFEA00-6173-nodesc",
-        "stroke-opacity": 1,
-        "stroke": "#ffea00",
-        "stroke-width": 6.173
+        "Titre": "Auscultation chaussée",
+        "Date début": "2027-01-04",
+        "Date fin": "2027-02-02",
+        "Détail": "Carottages de chaussée afin d’ausculter les RD.",
+        "Type": "Circulation alternée"
       }
     },
     {
@@ -270,10 +273,11 @@
       },
       "properties": {
         "name": "Avenue Général de Gaulle - 1,25km",
-        "styleUrl": "#line-FFEA00-5034-nodesc",
-        "stroke-opacity": 1,
-        "stroke": "#ffea00",
-        "stroke-width": 5.034
+        "Titre": "Auscultation chaussée",
+        "Date début": "2027-01-04",
+        "Date fin": "2027-02-02",
+        "Détail": "Carottages de chaussée afin d’ausculter les RD.",
+        "Type": "Circulation alternée"
       }
     },
     {
@@ -295,10 +299,11 @@
       },
       "properties": {
         "name": "Avenue Sable d'expert - 1,7km",
-        "styleUrl": "#line-FFEA00-3118-nodesc",
-        "stroke-opacity": 1,
-        "stroke": "#ffea00",
-        "stroke-width": 3.118
+        "Titre": "Auscultation chaussée",
+        "Date début": "2027-01-04",
+        "Date fin": "2027-02-02",
+        "Détail": "Carottages de chaussée afin d’ausculter les RD.",
+        "Type": "Circulation alternée"
       }
     },
     {
@@ -480,10 +485,11 @@
       },
       "properties": {
         "name": "Canterane RD108 - 4km",
-        "styleUrl": "#line-FFEA00-3311-nodesc",
-        "stroke-opacity": 1,
-        "stroke": "#ffea00",
-        "stroke-width": 3.311
+        "Titre": "Auscultation chaussée",
+        "Date début": "2027-01-04",
+        "Date fin": "2027-02-02",
+        "Détail": "Carottages de chaussée afin d’ausculter les RD.",
+        "Type": "Circulation alternée"
       }
     },
     {
@@ -915,10 +921,11 @@
       },
       "properties": {
         "name": "Esteyrolle - Isle St Georges 7,6km",
-        "styleUrl": "#line-FFEA00-5018-nodesc",
-        "stroke-opacity": 1,
-        "stroke": "#ffea00",
-        "stroke-width": 5.018
+        "Titre": "Auscultation chaussée",
+        "Date début": "2027-01-04",
+        "Date fin": "2027-02-02",
+        "Détail": "Carottages de chaussée afin d’ausculter les RD.",
+        "Type": "Circulation alternée"
       }
     },
     {
@@ -960,10 +967,11 @@
       },
       "properties": {
         "name": "SME Sable expert - 0,5km",
-        "styleUrl": "#line-7CB342-5666-nodesc",
-        "stroke-opacity": 1,
-        "stroke": "#7cb342",
-        "stroke-width": 5.666
+        "Titre": "Auscultation chaussée",
+        "Date début": "2027-01-04",
+        "Date fin": "2027-02-02",
+        "Détail": "Carottages de chaussée afin d’ausculter les RD.",
+        "Type": "Circulation alternée"
       }
     },
     {
@@ -1040,10 +1048,11 @@
       },
       "properties": {
         "name": "Truchon - 1km",
-        "styleUrl": "#line-FFEA00-4466-nodesc",
-        "stroke-opacity": 1,
-        "stroke": "#ffea00",
-        "stroke-width": 4.466
+        "Titre": "Auscultation chaussée",
+        "Date début": "2027-01-04",
+        "Date fin": "2027-02-02",
+        "Détail": "Carottages de chaussée afin d’ausculter les RD.",
+        "Type": "Circulation alternée"
       }
     },
     {
