@@ -1167,29 +1167,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            -0.536603,
-            44.74957
-          ],
-          [
-            -0.536269,
-            44.749689
-          ]
-        ]
-      },
-      "properties": {
-        "Titre": "PN10 fermé",
-        "Date début": "2026-11-30",
-        "Type": "Route barrée",
-        "Marché": "GCOA7",
-        "Date fin": "2026-12-05"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
             -0.519511,
             44.728748
           ],
@@ -1234,6 +1211,51 @@
         "Détail": "Mise en place d'un alternat afin de permettre le croisement de bus sur cet itinéraire",
         "Marché": "GCOA3",
         "Titre": "Alternat Déconstruction PRO Marguerites"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.526455,
+            44.733342
+          ],
+          [
+            -0.526115,
+            44.732935
+          ],
+          [
+            -0.525927,
+            44.732712
+          ],
+          [
+            -0.525218,
+            44.732108
+          ],
+          [
+            -0.524726,
+            44.73169
+          ],
+          [
+            -0.523733,
+            44.731166
+          ],
+          [
+            -0.522654,
+            44.730954
+          ]
+        ]
+      },
+      "properties": {
+        "Date début": "2027-02-01",
+        "Date fin": "2027-02-05",
+        "Type": "Route barrée",
+        "Marché": "VPEM2",
+        "Détail": "Travaux de nuit : heure début 20h, heure fin 6h",
+        "Durée max (j)": "5",
+        "Titre": "Enrobés RD108"
       }
     },
     {
@@ -3109,6 +3131,64 @@
         "type": "LineString",
         "coordinates": [
           [
+            -0.536603,
+            44.74957
+          ],
+          [
+            -0.536269,
+            44.749689
+          ]
+        ]
+      },
+      "properties": {
+        "Titre": "PN10 fermé",
+        "Date début": "2026-11-30",
+        "Type": "Route barrée",
+        "Marché": "GCOA7",
+        "Arrêté": "361-2026",
+        "Date fin": "2026-12-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.533738,
+            44.744509
+          ],
+          [
+            -0.533792,
+            44.744829
+          ],
+          [
+            -0.53435,
+            44.745758
+          ],
+          [
+            -0.536538,
+            44.749526
+          ]
+        ]
+      },
+      "properties": {
+        "Titre": "Travaux de murs de soutènements - Balette",
+        "Date début": "2026-10-05",
+        "Date fin": "2027-03-03",
+        "Type": "Route barrée",
+        "Durée max (j)": "60",
+        "Détail": "Prorogation  de l'arrêté 303.2026 (phase 1 jusqu'au 15/01)",
+        "Marché": "GCOA7",
+        "Arrêté": "367.2026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             -0.506264,
             44.717132,
             0
@@ -4724,6 +4804,38 @@
         "Type": "Route barrée",
         "Durée max (j)": "46",
         "Marché": "GCOA8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.525218,
+            44.732108
+          ],
+          [
+            -0.524726,
+            44.73169
+          ],
+          [
+            -0.523733,
+            44.731166
+          ],
+          [
+            -0.522654,
+            44.730954
+          ]
+        ]
+      },
+      "properties": {
+        "Date début": "2027-01-18",
+        "Type": "Circulation alternée",
+        "Marché": "VPEM2",
+        "Titre": "Poutre de rive RD108",
+        "Date fin": "2027-01-29",
+        "Arrêté": "GM-2026-277-ACT"
       }
     }
   ]
