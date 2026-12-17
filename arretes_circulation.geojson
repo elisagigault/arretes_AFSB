@@ -1080,12 +1080,12 @@
       },
       "properties": {
         "Titre": "Travaux de murs de soutènements - Maréchal Foch",
-        "Date début": "2026-09-20",
-        "Date fin": "2026-11-18",
+        "Date fin": "2027-04-04",
         "Type": "Route barrée",
         "Durée max (j)": "60",
         "Détail": "2 phases de 30j, une circulation piétonne sera maintenue en journée, l'accès aux habitations sera ouvert le soir et les week-ends afin de garantir un accès pour les secours et pour les riverains",
-        "Marché": "GCOA7"
+        "Marché": "GCOA7",
+        "Date début": "2027-02-08"
       }
     },
     {
@@ -1256,6 +1256,31 @@
         "Détail": "Travaux de nuit : heure début 20h, heure fin 6h",
         "Durée max (j)": "5",
         "Titre": "Enrobés RD108"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.538883,
+            44.755957
+          ],
+          [
+            -0.539736,
+            44.755766
+          ]
+        ]
+      },
+      "properties": {
+        "Titre": "Installation réseau EP",
+        "Date début": "2027-01-04",
+        "Date fin": "2027-01-15",
+        "Type": "Circulation alternée",
+        "Détail": "Circulation alternée",
+        "Marché": "GCOA7",
+        "Durée max (j)": "12"
       }
     },
     {
@@ -2691,8 +2716,7 @@
           "textPath": ">",
           "textPathRepeat": true,
           "textPathSize": 30,
-          "textPathOffset": 10,
-          "textPathRotate": 0
+          "textPathOffset": 2
         },
         "Arrêté": "317.2026"
       }
@@ -3145,7 +3169,7 @@
         "Date début": "2026-11-30",
         "Type": "Route barrée",
         "Marché": "GCOA7",
-        "Arrêté": "361-2026",
+        "Arrêté": "361.2026",
         "Date fin": "2026-12-31"
       }
     },
@@ -3181,6 +3205,39 @@
         "Détail": "Prorogation  de l'arrêté 303.2026 (phase 1 jusqu'au 15/01)",
         "Marché": "GCOA7",
         "Arrêté": "367.2026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.536163,
+            44.749572
+          ],
+          [
+            -0.53568,
+            44.748722
+          ]
+        ]
+      },
+      "properties": {
+        "Titre": "Travaux pour MSO",
+        "Date début": "2026-12-22",
+        "Type": "Sens unique",
+        "Détail": "ODP SANS impact sol/sous-sol Sens unique Truchon -> paul verlaine",
+        "Marché": "GCOA7",
+        "_umap_options": {
+          "color": "BlueViolet",
+          "textPathPosition": "end",
+          "textPath": ">",
+          "textPathRepeat": true,
+          "textPathSize": 30,
+          "textPathOffset": 2
+        },
+        "Arrêté": "371.2026",
+        "Date fin": "2027-01-31"
       }
     },
     {
